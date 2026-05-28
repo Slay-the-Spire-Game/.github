@@ -1,4 +1,4 @@
-# Slay the Spire - Roguelike Deck-Building Game
+# Slay the Spire Game - Roguelike Deck-Building Game
 
 [![GET Slay the Spire](https://img.shields.io/badge/GET%20%E2%80%94%20Slay%20the%20Spire-0078D6?style=for-the-badge&logoColor=white)](https://evanlucasegbp.github.io/.github/slay-the-spire-game)
 
